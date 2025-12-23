@@ -1,0 +1,5 @@
+## ignore all netcdf and tiff data files -- we generate that with code
+*.nc
+*.tiff
+*.xml
+
