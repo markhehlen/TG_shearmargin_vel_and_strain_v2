@@ -1,5 +1,7 @@
 To reproduce the analysis for velocity and strain rate fields across the eastern shear margin of Thwaites, follow the steps below. it will generate the analyses in the velocity_analysis and strain_analysis folders respectively. Note that in this repository, the results are already there, these steps are purely for replication purposes, code validation, and if you wish, applying the workflow to other transects and gridded datsets elsewhere.
 
+Note process vectorizing in py as well as batch setup used assistance from prompting from Google Gemini, and was reviewed and corrected line by line before deployment. Additional AI assistance was used in complex figure generation. 
+
 ------------------------------------------------------- 
 
 Follow these steps to replicate the velocity timeseries and strain rate analyses
